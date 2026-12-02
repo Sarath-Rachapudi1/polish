@@ -14,9 +14,9 @@
 
 ## Watch the intro
 
-<a href="https://claude.ai/artifact/WgopQ9xNvgTYkXrEWFJ28j">
-  <img src="assets/video-poster.png" alt="Watch the 50-second intro to Polish" width="100%">
-</a>
+https://github.com/user-attachments/assets/8b582421-fe5c-4dce-833f-c676aa91e134
+
+Prefer a bigger version? [Download the 720p video](assets/polish-intro.mp4).
 
 ## Shortcuts
 
