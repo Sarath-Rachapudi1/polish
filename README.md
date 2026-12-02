@@ -1,49 +1,83 @@
-# Polish website
+<p align="center">
+  <img src="assets/banner.png" alt="Polish: tap a key and your message comes back polished" width="100%">
+</p>
 
-The launch site for **Polish**, a free, open-source Mac app: tap Right ⌥ and the text you're typing comes back fixed and polished, in any app.
+<p align="center">
+  <a href="https://github.com/Sarath-Rachapudi1/polish/raw/main/downloads/Polish-5.3.dmg"><b>Download for Mac</b></a> ·
+  <a href="#watch-the-intro">Watch the intro</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#shortcuts">Shortcuts</a> ·
+  <a href="https://sarath-rachapudi1.github.io/polish/">Website</a>
+</p>
 
-Made by Sarath.
+**Polish** is a free, open-source Mac app that fixes your writing where you type it. Tap **Right ⌥** in Slack, Microsoft Teams, Gmail, Notes, Google Docs or any other text box, and your message is rewritten with correct grammar and a professional tone, then pasted back in place. It reads the window for context, understands Hinglish, and uses the AI provider you choose with your own key.
 
-## What's here
+## Watch the intro
 
-```
-index.html                 the whole site (one page, no build step)
-assets/                    app icon and real screenshots of the app
-downloads/Polish-5.3.dmg   the Mac installer (Apple Silicon)
-.nojekyll                  tells GitHub Pages to serve files as they are
-```
+<a href="https://claude.ai/artifact/WgopQ9xNvgTYkXrEWFJ28j">
+  <img src="assets/video-poster.png" alt="Watch the 50-second intro to Polish" width="100%">
+</a>
 
-## Publish it on GitHub Pages
+## Shortcuts
 
-1. Create a new repository on GitHub (for example `polish-website`) and push this folder:
-   ```bash
-   git remote add origin https://github.com/<you>/polish-website.git
-   git push -u origin main
-   ```
-2. In the repository, open **Settings → Pages**, set **Source** to *Deploy from a branch*, choose `main` and `/ (root)`, and save.
-3. After a minute the site is live at `https://<you>.github.io/polish-website/`.
+| Key | What it does |
+| --- | --- |
+| Tap **Right ⌥** | Fix the text in the box you're typing in: grammar and a professional rewrite, pasted back in place |
+| Hold **Right ⌥** | Open the tone picker, then press **1–7**: Professional, Friendly, Shorter, Firm, Apologetic, Bullet points, Grammar only |
+| Tap **Right ⌘** | Draft a reply: type a few rough notes and Polish writes a reply that fits the conversation |
+| **⌃⇧U** | Undo: put your original text back |
+| **Esc** | Cancel a rewrite in progress |
 
-To preview locally, open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
+## Screenshots
 
-## Releasing a new version
+| While it works | When it's done | Tone picker |
+| :---: | :---: | :---: |
+| <img src="assets/hud-busy.png" width="280" alt="Polish card while working"> | <img src="assets/hud-ok.png" width="280" alt="Polish card when done"> | <img src="assets/hud-picker.png" width="280" alt="Tone picker"> |
 
-1. Build the new DMG with `./make_dmg.sh` in the app's repository.
-2. Replace `downloads/Polish-<version>.dmg`, and update the file name, version, size and SHA-256 in the **Download** section of `index.html`:
-   ```bash
-   shasum -a 256 downloads/Polish-<version>.dmg
-   ```
-3. Commit and push.
+| Menu-bar panel | Setup guide |
+| :---: | :---: |
+| <img src="assets/panel.png" width="300" alt="Polish menu-bar panel"> | <img src="assets/ob-ai.png" width="420" alt="Polish setup guide, Connect your AI step"> |
 
-Tip: once the app's source repository exists, attach each DMG to a **GitHub Release** there and point the Download button at the release file. That keeps large installers out of the website's git history.
+## Install
 
-## Still to fill in
+Polish runs on Macs with Apple Silicon (M1 and later).
 
-- The GitHub link for the app's source code (the site says "GitHub link coming soon").
-- The open-source licence.
-- The intro video link points to the Claude artifact; share it publicly, or export it as MP4 and add it to `assets/`.
+1. **Download** [Polish-5.3.dmg](https://github.com/Sarath-Rachapudi1/polish/raw/main/downloads/Polish-5.3.dmg), open it and drag **Polish** into **Applications**.
+2. **Open it the first time.** Polish isn't notarized by Apple yet, so macOS may block it. Go to **System Settings › Privacy & Security** and click **Open Anyway**.
+3. **Allow two permissions** when the setup guide asks: **Accessibility** (to read and paste text) and **Screen Recording** (so it can see the conversation for context and replies).
+4. **Add your AI key.** Pick a provider, paste your key, and Polish tests it before you finish.
 
-## Download checksum
+The setup guide takes about two minutes and picks up where you left off if you close it.
 
 ```
 SHA-256 (Polish-5.3.dmg) = 95555e04d0ce19b55ae51f26b322b3c2ec39a5277438f4b69b837a423079b48e
 ```
+
+## Use the AI you already pay for
+
+OpenAI · Anthropic Claude · Google Gemini · xAI Grok · DeepSeek · Mistral · Groq · OpenRouter · Ollama (runs on your Mac) · any OpenAI-compatible endpoint
+
+Your key is stored in a private file on your Mac (`~/Library/Application Support/Polish/`). Your text, and a screenshot of the window if you allow it, go only to the provider you pick.
+
+## How it works
+
+1. **Read:** grabs the text from the box you're typing in.
+2. **Context:** looks at the window so it knows who you're writing to.
+3. **Rewrite:** your AI provider fixes it. Hinglish in, clear English out.
+4. **Paste:** drops the new text in place and restores your clipboard.
+
+## This repository
+
+```
+index.html                 the Polish website (served by GitHub Pages)
+assets/                    app icon, banner and real screenshots of the app
+downloads/Polish-5.3.dmg   the Mac installer
+```
+
+The app's source code is coming to this repository soon.
+
+To publish the website: **Settings › Pages**, set **Source** to *Deploy from a branch*, choose `main` and `/ (root)`, and save. It goes live at https://sarath-rachapudi1.github.io/polish/.
+
+## Credits
+
+Made by Sarath.
